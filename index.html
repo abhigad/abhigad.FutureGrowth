@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FutureGrowth | Advisor Opportunity Intelligence Platform</title>
+<meta name="description" content="Executive portfolio dashboard: KPIs, AI recommendations, adoption, lineage, data quality and ROI.">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="stylesheet" href="css/styles.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <img src="assets/logo.svg" alt="FutureGrowth Investments">
+      <div class="tag"><b>Opportunity Intelligence</b><span>Advisor Platform v3.1</span></div>
+    </div>
+    <div class="filters" role="group" aria-label="Global filters">
+      <div class="field"><label for="f-product">Product</label>
+        <select id="f-product"><option value="all">All Products</option><option>ETF</option><option>Mutual Fund</option><option>SMA</option></select></div>
+      <div class="field"><label for="f-region">Region</label>
+        <select id="f-region"><option value="all">All Regions</option><option>West</option><option>East</option><option>Central</option></select></div>
+      <div class="field"><label for="f-time">Time</label>
+        <select id="f-time"><option value="3">Q4-2026</option><option value="2">Q3-2026</option><option value="1">Q2-2026</option><option value="0">Q1-2026</option></select></div>
+      <button class="btn" id="btn-reset" title="Reset filters">Reset</button>
+      <button class="btn" id="btn-csv" title="Download current KPIs as CSV">Export CSV</button>
+      <button class="btn primary" id="btn-print" title="Print / save as PDF">Print</button>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Dashboard sections" id="tabs"></nav>
+</header>
+
+<main id="main">
+  <section id="exec" class="page" role="tabpanel"></section>
+  <section id="business" class="page" role="tabpanel"></section>
+  <section id="ops" class="page" role="tabpanel"></section>
+  <section id="ai" class="page" role="tabpanel"></section>
+  <section id="adoption" class="page" role="tabpanel"></section>
+  <section id="lineage" class="page" role="tabpanel"></section>
+  <section id="roi" class="page" role="tabpanel"></section>
+  <section id="story" class="page" role="tabpanel"></section>
+</main>
+
+<footer>
+  <span>© FutureGrowth Investments · Illustrative sample data for demonstration only</span>
+  <span>Shortcuts: <b>1–8</b> switch sections · <b>←/→</b> story steps</span>
+</footer>
+
+<script src="js/data.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/sections.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
